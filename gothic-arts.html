@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Arts and Fortune · Memory Images</title>
+<style>
+  :root { --ink:#2b2118; --mute:#7a6a58; --paper:#f4eee2; --line:#d9cdb6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+         font:17px/1.45 Georgia, "Iowan Old Style", "Palatino Linotype", serif; }
+  a { color:inherit; }
+  header { max-width:720px; margin:0 auto; padding:48px 20px 20px; text-align:center; }
+  header h1 { font-size:2.4rem; font-weight:normal; letter-spacing:.02em; margin:0 0 8px; }
+  header p { color:var(--mute); margin:0; }
+  .back { display:inline-block; margin-bottom:14px; color:var(--mute); text-decoration:none; font-size:.95rem; }
+  .back:hover { color:var(--ink); }
+  main { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:36px 28px; align-items:start; max-width:1240px; margin:0 auto; padding:20px 20px 60px; }
+  figure { margin:0; }
+  figure img, .group img { display:block; width:100%; height:auto; background:#e8dfcd; border:1px solid var(--line); }
+  figcaption { padding-top:8px; }
+  .section { grid-column:1/-1; text-align:center; border-top:1px solid var(--line); padding-top:32px; }
+  .section:first-child { border-top:0; padding-top:0; }
+  .section h3 { font-size:1.8rem; font-weight:normal; margin:0 0 4px; }
+  .section p { color:var(--mute); margin:0; }
+  .group { text-decoration:none; display:block; }
+  .group img { aspect-ratio:4/3; object-fit:cover; object-position:top; transition:opacity .15s; }
+  .group:hover img { opacity:.85; }
+  .group:hover h2 { text-decoration:underline; }
+  h2 { font-size:1.02rem; margin:0; font-weight:bold; }
+  h2 span { font-weight:normal; color:var(--mute); font-size:.9rem; margin-left:4px; }
+  figcaption p, .group p { margin:2px 0 0; font-size:.95rem; }
+  small { display:block; color:var(--mute); font-size:.78rem; margin-top:3px; font-style:italic; }
+  nav.pager { max-width:1240px; margin:0 auto; padding:0 20px 24px; display:flex; justify-content:space-between; gap:20px; }
+  nav.pager a { text-decoration:none; color:var(--mute); }
+  nav.pager a:hover { color:var(--ink); }
+  footer { max-width:720px; margin:0 auto; padding:0 20px 48px; color:var(--mute); font-size:.85rem; text-align:center; }
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="./">← Memory Images</a>
+  <h1>The Arts and Fortune</h1>
+  <p>The Liberal Arts, Philosophy and the Wheel of Fortune. 7 images; click one for the full size.</p>
+</header>
+<main>
+<figure>
+  <a href="img/132.jpg"><img src="img/132.jpg" width="513" height="447" loading="lazy" alt="Grammar and Dialectic"></a>
+  <figcaption><h2>Grammar and Dialectic <span>Auxerre</span></h2><p>Grammar with her pupils, Dialectic with her serpent: each Liberal Art known by her attribute.</p><small>The Gothic Image (Émile Mâle)</small></figcaption>
+</figure>
+<figure>
+  <a href="img/133.jpg"><img src="img/133.jpg" width="489" height="489" loading="lazy" alt="Music"></a>
+  <figcaption><h2>Music <span>Laon, window</span></h2><p>Music strikes bells with a hammer.</p><small>The Gothic Image (Émile Mâle)</small></figcaption>
+</figure>
+<figure>
+  <a href="img/134.jpg"><img src="img/134.jpg" width="241" height="459" loading="lazy" alt="Grammar and Music with their masters"></a>
+  <figcaption><h2>Grammar and Music with their masters <span>Chartres</span></h2><p>Each Art sits above the ancient writer who stands for it: Donatus or Priscian, Pythagoras.</p><small>The Gothic Image (Émile Mâle)</small></figcaption>
+</figure>
+<figure>
+  <a href="img/135.jpg"><img src="img/135.jpg" width="279" height="471" loading="lazy" alt="Philosophy"></a>
+  <figcaption><h2>Philosophy <span>Laon</span></h2><p>Boethius&#x27;s Philosophy: head in the clouds, a ladder on her robe, books and a sceptre.</p><small>The Gothic Image (Émile Mâle)</small></figcaption>
+</figure>
+<figure>
+  <a href="img/136.jpg"><img src="img/136.jpg" width="291" height="440" loading="lazy" alt="Philosophy"></a>
+  <figcaption><h2>Philosophy <span>Sens</span></h2><small>The Gothic Image (Émile Mâle)</small></figcaption>
+</figure>
+<figure>
+  <a href="img/137.jpg"><img src="img/137.jpg" width="489" height="267" loading="lazy" alt="The Wheel of Fortune"></a>
+  <figcaption><h2>The Wheel of Fortune <span>Amiens, rose window</span></h2><p>Little figures climb one side of the rose and fall off the other.</p><small>The Gothic Image (Émile Mâle)</small></figcaption>
+</figure>
+<figure>
+  <a href="img/138.jpg"><img src="img/138.jpg" width="753" height="519" loading="lazy" alt="The Wheel of Fortune"></a>
+  <figcaption><h2>The Wheel of Fortune <span>Hortus deliciarum, 12th c.</span></h2><p>Fortune turns the crank; the king at the top is about to go under.</p><small>The Gothic Image (Émile Mâle)</small></figcaption>
+</figure>
+</main>
+<nav class="pager"><span><a href="gothic-months.html">← The labours of the months</a></span><span><a href="gothic-virtues.html">Virtues and vices →</a></span></nav>
+<footer>Images gathered from <i>The Medieval Craft of Memory (Carruthers &amp; Ziolkowski)</i>, <i>The Art of Memory (Frances Yates)</i>, <i>The Book of Trees (Manuel Lima)</i>, <i>The Book of Circles (Manuel Lima)</i>, <i>Cartographies of Time (Rosenberg &amp; Grafton)</i>, <i>The Gothic Image (Émile Mâle)</i>.</footer>
+</body>
+</html>

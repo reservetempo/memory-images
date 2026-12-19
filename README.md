@@ -1,6 +1,6 @@
 # Memory Images
 
-Medieval and Renaissance memory images in ten groups (memory places, the Guidonian hand, wheels, trees, maps, Bruno, Fludd and the memory theatres), each with a short title and explainer.
+Medieval, Gothic and Renaissance memory images in sixteen groups (memory places, the Guidonian hand, wheels, trees, maps, Gothic virtues and vices, symbolic windows, Bruno, Fludd and the memory theatres), each with a short title and explainer.
 
 Live: https://reservetempo.github.io/memory-images/
 
