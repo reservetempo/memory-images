@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robert Fludd · Memory Images</title>
+<style>
+  :root { --ink:#2b2118; --mute:#7a6a58; --paper:#f4eee2; --line:#d9cdb6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+         font:17px/1.45 Georgia, "Iowan Old Style", "Palatino Linotype", serif; }
+  a { color:inherit; }
+  header { max-width:720px; margin:0 auto; padding:48px 20px 20px; text-align:center; }
+  header h1 { font-size:2.4rem; font-weight:normal; letter-spacing:.02em; margin:0 0 8px; }
+  header p { color:var(--mute); margin:0; }
+  .back { display:inline-block; margin-bottom:14px; color:var(--mute); text-decoration:none; font-size:.95rem; }
+  .back:hover { color:var(--ink); }
+  main { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:36px 28px; align-items:start; max-width:1240px; margin:0 auto; padding:20px 20px 60px; }
+  figure { margin:0; }
+  figure img, .group img { display:block; width:100%; height:auto; background:#e8dfcd; border:1px solid var(--line); }
+  figcaption { padding-top:8px; }
+  .section { grid-column:1/-1; text-align:center; border-top:1px solid var(--line); padding-top:32px; }
+  .section:first-child { border-top:0; padding-top:0; }
+  .section h3 { font-size:1.8rem; font-weight:normal; margin:0 0 4px; }
+  .section p { color:var(--mute); margin:0; }
+  .group { text-decoration:none; display:block; }
+  .group img { aspect-ratio:4/3; object-fit:cover; object-position:top; transition:opacity .15s; }
+  .group:hover img { opacity:.85; }
+  .group:hover h2 { text-decoration:underline; }
+  h2 { font-size:1.02rem; margin:0; font-weight:bold; }
+  h2 span { font-weight:normal; color:var(--mute); font-size:.9rem; margin-left:4px; }
+  figcaption p, .group p { margin:2px 0 0; font-size:.95rem; }
+  small { display:block; color:var(--mute); font-size:.78rem; margin-top:3px; font-style:italic; }
+  nav.pager { max-width:1240px; margin:0 auto; padding:0 20px 24px; display:flex; justify-content:space-between; gap:20px; }
+  nav.pager a { text-decoration:none; color:var(--mute); }
+  nav.pager a:hover { color:var(--ink); }
+  footer { max-width:720px; margin:0 auto; padding:0 20px 48px; color:var(--mute); font-size:.85rem; text-align:center; }
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="./">← Memory Images</a>
+  <h1>Robert Fludd</h1>
+  <p>The zodiac and the theatre as memory places. 5 images; click one for the full size.</p>
+</header>
+<main>
+<figure>
+  <a href="img/103.jpg"><img src="img/103.jpg" width="400" height="591" loading="lazy" alt="Fludd&#x27;s Ars memoriae"></a>
+  <figcaption><h2>Fludd&#x27;s Ars memoriae <span>1619</span></h2><p>The opening page: the eye of imagination looks out of the head into the memory places.</p><small>The Art of Memory (Frances Yates)</small></figcaption>
+</figure>
+<figure>
+  <a href="img/104.jpg"><img src="img/104.jpg" width="367" height="550" loading="lazy" alt="The zodiac as memory"></a>
+  <figcaption><h2>The zodiac as memory <span>1619</span></h2><p>Fludd&#x27;s &#x27;round art&#x27;: the heavens themselves as places for images.</p><small>The Art of Memory (Frances Yates)</small></figcaption>
+</figure>
+<figure>
+  <a href="img/105.jpg"><img src="img/105.jpg" width="346" height="550" loading="lazy" alt="The Theatre"></a>
+  <figcaption><h2>The Theatre <span>1619</span></h2><p>Fludd&#x27;s &#x27;square art&#x27;: a theatre stage whose doors and columns are memory places.</p><small>The Art of Memory (Frances Yates)</small></figcaption>
+</figure>
+<figure>
+  <a href="img/106.jpg"><img src="img/106.jpg" width="450" height="340" loading="lazy" alt="Secondary theatre"></a>
+  <figcaption><h2>Secondary theatre <span>1619</span></h2><p>An empty room of five doors, a smaller set of places.</p><small>The Art of Memory (Frances Yates)</small></figcaption>
+</figure>
+<figure>
+  <a href="img/107.jpg"><img src="img/107.jpg" width="450" height="389" loading="lazy" alt="Secondary theatre"></a>
+  <figcaption><h2>Secondary theatre <span>1619</span></h2><p>The same, with a chequered floor to count positions.</p><small>The Art of Memory (Frances Yates)</small></figcaption>
+</figure>
+</main>
+<nav class="pager"><span><a href="bruno.html">← Giordano Bruno</a></span><span></span></nav>
+<footer>Images gathered from <i>The Medieval Craft of Memory (Carruthers &amp; Ziolkowski)</i>, <i>The Art of Memory (Frances Yates)</i>, <i>The Book of Trees (Manuel Lima)</i>, <i>The Book of Circles (Manuel Lima)</i>, <i>Cartographies of Time (Rosenberg &amp; Grafton)</i>.</footer>
+</body>
+</html>

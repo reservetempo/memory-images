@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cosmos and maps · Memory Images</title>
+<style>
+  :root { --ink:#2b2118; --mute:#7a6a58; --paper:#f4eee2; --line:#d9cdb6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+         font:17px/1.45 Georgia, "Iowan Old Style", "Palatino Linotype", serif; }
+  a { color:inherit; }
+  header { max-width:720px; margin:0 auto; padding:48px 20px 20px; text-align:center; }
+  header h1 { font-size:2.4rem; font-weight:normal; letter-spacing:.02em; margin:0 0 8px; }
+  header p { color:var(--mute); margin:0; }
+  .back { display:inline-block; margin-bottom:14px; color:var(--mute); text-decoration:none; font-size:.95rem; }
+  .back:hover { color:var(--ink); }
+  main { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:36px 28px; align-items:start; max-width:1240px; margin:0 auto; padding:20px 20px 60px; }
+  figure { margin:0; }
+  figure img, .group img { display:block; width:100%; height:auto; background:#e8dfcd; border:1px solid var(--line); }
+  figcaption { padding-top:8px; }
+  .section { grid-column:1/-1; text-align:center; border-top:1px solid var(--line); padding-top:32px; }
+  .section:first-child { border-top:0; padding-top:0; }
+  .section h3 { font-size:1.8rem; font-weight:normal; margin:0 0 4px; }
+  .section p { color:var(--mute); margin:0; }
+  .group { text-decoration:none; display:block; }
+  .group img { aspect-ratio:4/3; object-fit:cover; object-position:top; transition:opacity .15s; }
+  .group:hover img { opacity:.85; }
+  .group:hover h2 { text-decoration:underline; }
+  h2 { font-size:1.02rem; margin:0; font-weight:bold; }
+  h2 span { font-weight:normal; color:var(--mute); font-size:.9rem; margin-left:4px; }
+  figcaption p, .group p { margin:2px 0 0; font-size:.95rem; }
+  small { display:block; color:var(--mute); font-size:.78rem; margin-top:3px; font-style:italic; }
+  nav.pager { max-width:1240px; margin:0 auto; padding:0 20px 24px; display:flex; justify-content:space-between; gap:20px; }
+  nav.pager a { text-decoration:none; color:var(--mute); }
+  nav.pager a:hover { color:var(--ink); }
+  footer { max-width:720px; margin:0 auto; padding:0 20px 48px; color:var(--mute); font-size:.85rem; text-align:center; }
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="./">← Memory Images</a>
+  <h1>Cosmos and maps</h1>
+  <p>The world and the heavens drawn as rings to remember. 7 images; click one for the full size.</p>
+</header>
+<main>
+<figure>
+  <a href="img/083.jpg"><img src="img/083.jpg" width="1400" height="1778" loading="lazy" alt="Earth and the seven planets"></a>
+  <figcaption><h2>Earth and the seven planets <span>ca. 1410</span></h2><p>Earth at the centre of the planetary circles, from a medical manuscript.</p><small>The Book of Circles (Manuel Lima)</small></figcaption>
+</figure>
+<figure>
+  <a href="img/084.jpg"><img src="img/084.jpg" width="432" height="431" loading="lazy" alt="Earth and the four elements"></a>
+  <figcaption><h2>Earth and the four elements <span>15th c.</span></h2><p>Dati&#x27;s rings: earth, water, air, fire, then the heavens.</p><small>The Book of Circles (Manuel Lima)</small></figcaption>
+</figure>
+<figure>
+  <a href="img/085.jpg"><img src="img/085.jpg" width="306" height="381" loading="lazy" alt="God the Architect"></a>
+  <figcaption><h2>God the Architect <span>ca. 1250</span></h2><p>God holds the universe as a set of rings.</p><small>The Book of Circles (Manuel Lima)</small></figcaption>
+</figure>
+<figure>
+  <a href="img/086.jpg"><img src="img/086.jpg" width="477" height="473" loading="lazy" alt="T-O map"></a>
+  <figcaption><h2>T-O map <span>1472</span></h2><p>Isidore&#x27;s world in a circle: Asia on top, Europe and Africa below, split by a T of water.</p><small>The Book of Circles (Manuel Lima)</small></figcaption>
+</figure>
+<figure>
+  <a href="img/087.jpg"><img src="img/087.jpg" width="398" height="406" loading="lazy" alt="T-O map"></a>
+  <figcaption><h2>T-O map <span>12th c.</span></h2><p>The same three-part scheme, easy to draw and recall.</p><small>The Book of Circles (Manuel Lima)</small></figcaption>
+</figure>
+<figure>
+  <a href="img/088.jpg"><img src="img/088.jpg" width="559" height="548" loading="lazy" alt="Mappa mundi"></a>
+  <figcaption><h2>Mappa mundi <span>1320</span></h2><p>Pietro Vesconte&#x27;s world map, east at the top.</p><small>The Book of Circles (Manuel Lima)</small></figcaption>
+</figure>
+<figure>
+  <a href="img/089.jpg"><img src="img/089.jpg" width="578" height="649" loading="lazy" alt="Bloodletting man"></a>
+  <figcaption><h2>Bloodletting man <span>ca. 1420</span></h2><p>A body inside the zodiac, with lines tying each sign to a part of the body.</p><small>The Book of Circles (Manuel Lima)</small></figcaption>
+</figure>
+</main>
+<nav class="pager"><span><a href="timelines.html">← Timelines</a></span><span><a href="theatres.html">Theatres and handbooks →</a></span></nav>
+<footer>Images gathered from <i>The Medieval Craft of Memory (Carruthers &amp; Ziolkowski)</i>, <i>The Art of Memory (Frances Yates)</i>, <i>The Book of Trees (Manuel Lima)</i>, <i>The Book of Circles (Manuel Lima)</i>, <i>Cartographies of Time (Rosenberg &amp; Grafton)</i>.</footer>
+</body>
+</html>

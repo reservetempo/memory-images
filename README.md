@@ -1,6 +1,6 @@
-# Medieval Memory Images
+# Memory Images
 
-A single page of medieval memory images (memory places, figures, the Guidonian hand, wheels, trees and maps), each with a short title and explainer.
+Medieval and Renaissance memory images in ten groups (memory places, the Guidonian hand, wheels, trees, maps, Bruno, Fludd and the memory theatres), each with a short title and explainer.
 
 Live: https://reservetempo.github.io/medieval-memory-images/
 
